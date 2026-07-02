@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+.page {
+    width: 100%;
+}
+
+.page-title {
+    margin: 0;
+    padding: 16px;
+    font-size: 62px;
+    line-height: 1;
+    font-weight: bold;
+    letter-spacing: -1.5px;
+}
+
+.hero {
+    background: #050505;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+}
+
+.hero h2 {
+    margin: 0;
+    font-family: Georgia;
+    font-size: 44px;
+    font-weight: bold;
+}
+
+.hero p {
+    margin: 18px;
+    font-family: Georgia;
+    font-size: 18px;
+}
+
+.hero .code {
+    margin-top: 16px;
+    font-size: 16px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 82px 1fr;
+    min-height: 414px;
+    background: #f2f0e8;
+}
+
+.sidebar {
+    padding-top: 12px;
+    background: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar a {
+    color: #2437b7;
+    text-decoration: none;
+    font-size: 17px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.content {
+    padding: 24px;
+    background-image: url("bgimg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Georgia;
+}
+ 
+.content h3 {
+    margin: 0 0 22px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.content ul {
+    margin: 0;
+    padding-left: 22px;
+    max-width: 1000px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.content li + li {
+    margin-top: 6px;
+}
+.content p {
+    margin: 0 0 22px;
+    max-width: 1000px;
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.footer {
+    background: #050505;
+    color: #fff;
+    text-align: center;
+    padding: 7px 12px;
+    font-family: Georgia;
+    font-size: 18px;
+}
+
+@media (max-width: 720px) {
+    .page-title {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 12px;
+        padding: 12px 8px;
+    }
+
+    .content {
+        padding: 24px;
+    }
+}
